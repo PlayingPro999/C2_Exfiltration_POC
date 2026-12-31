@@ -1,0 +1,36 @@
+{
+  "model_family": "XGBClassifier",
+  "cicids_shared_holdout": {
+    "roc_auc": 0.9995,
+    "precision": 0.9923,
+    "recall": 0.9824,
+    "f1": 0.9873,
+    "fpr": 0.001546,
+    "sim_precision_100_per_1m": 0.059728
+  },
+  "w2_02_zeroshot": {
+    "rows": 24,
+    "positives": 12,
+    "roc_auc": 0.2361,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "confusion_matrix": [
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        0
+      ]
+    ]
+  },
+  "port_only_shortcut": {
+    "columns": [
+      "Destination Port"
+    ],
+    "roc_auc": 0.9317,
+    "note": "Port-only proxy; raw IPs and capture timestamps were not present in cicids_full.csv."
+  }
+}

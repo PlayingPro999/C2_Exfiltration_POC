@@ -1,0 +1,20 @@
+{
+  "random_split": {
+    "split": "random_80_20",
+    "test_rows": 504160,
+    "accuracy": 0.9957,
+    "precision": 0.9923,
+    "recall": 0.9824,
+    "f1": 0.9873,
+    "roc_auc": 0.9995
+  },
+  "time_based_split": {
+    "split": "time_based_80_20",
+    "test_rows": 504160,
+    "accuracy": 0.9575,
+    "precision": 0.9985,
+    "recall": 0.8733,
+    "f1": 0.9317,
+    "roc_auc": 0.9949
+  }
+}

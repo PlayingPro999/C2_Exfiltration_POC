@@ -1,0 +1,18 @@
+{
+  "columns": [
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "is_malicious"
+  ],
+  "dtypes": {
+    "Flow Duration": "int64",
+    "Total Fwd Packets": "int64",
+    "Total Backward Packets": "int64",
+    "Total Length of Fwd Packets": "int64",
+    "Total Length of Bwd Packets": "int64",
+    "is_malicious": "int64"
+  }
+}

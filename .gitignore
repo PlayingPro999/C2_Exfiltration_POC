@@ -1,0 +1,5 @@
+data/raw/*.csv
+data/processed/cicids_full.csv
+data/processed/cicids_shared.csv
+__pycache__/
+*.pyc

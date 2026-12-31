@@ -1,0 +1,19 @@
+{
+  "columns_match": true,
+  "column_order": [
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "is_malicious"
+  ],
+  "dtypes_match": true,
+  "public_rows": 2520798,
+  "public_malicious": 425741,
+  "public_benign": 2095057,
+  "lab_rows": 24,
+  "lab_malicious": 12,
+  "lab_benign": 12,
+  "lab_malicious_fraction": 0.5
+}
