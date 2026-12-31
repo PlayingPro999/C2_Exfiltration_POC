@@ -19,10 +19,10 @@ Evaluated out-of-distribution (`0%` jitter training, IAT-only features; plot: `f
 
 | Jitter | Heur. Recall | Heur. FPR | XGB Recall | XGB FPR | Seq Fallback Recall | Seq Fallback FPR |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0% | 1.0 | 0.0 | 1.0 | 0.0 | 1.0 | 0.748 |
-| 10% | 1.0 | 0.016 | 1.0 | 0.0 | 1.0 | 0.624 |
-| 30% | 1.0 | 0.016 | 1.0 | 0.0 | 1.0 | 0.644 |
-| 50% | 1.0 | 0.0 | 1.0 | 0.0 | 1.0 | 0.632 |
+| 0% | 0.9967 | 0.0667 | 0.9733 | 0.0167 | 1.0 | 0.7667 |
+| 10% | 0.96 | 0.06 | 0.9533 | 0.0333 | 1.0 | 0.8 |
+| 30% | 0.7433 | 0.07 | 0.6633 | 0.0133 | 1.0 | 0.77 |
+| 50% | 0.2433 | 0.05 | 0.2233 | 0.0167 | 1.0 | 0.81 |
 
 ## 4. Limitations & Next Steps for Live Lab Validation
 - `w2_02_aligned.csv` contains 24 rows (12 `c2-beacon` positives; the port `9002` flow fell outside the UTC `ground_truth.csv` windows).
